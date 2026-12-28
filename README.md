@@ -1,4 +1,4 @@
-# Afterhours — Fest 2026
+# Afterhours — Fest 2027
 
 A responsive, browser-runnable prototype for a 100-seat college fest: event discovery, attendee and organizer views, five-minute holds, a checkout outcome simulator, digital pass display, and single-use check-in.
 
