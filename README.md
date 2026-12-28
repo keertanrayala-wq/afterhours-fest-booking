@@ -1,5 +1,7 @@
 # Afterhours — Fest 2027
 
+**Live app:** [https://keertanrayala-wq.github.io/afterhours-fest-booking/](https://keertanrayala-wq.github.io/afterhours-fest-booking/)
+
 A responsive, browser-runnable prototype for a 100-seat college fest: event discovery, attendee and organizer views, five-minute holds, a checkout outcome simulator, digital pass display, and single-use check-in.
 
 ## Run locally
